@@ -1,11 +1,11 @@
+
 "use client";
 
 import { useState } from "react";
 import { createClient } from "@/lib/supabase/client";
 
-const supabase = createClient();
-
 export default function ContactForm() {
+  const [supabase] = useState(() => createClient());
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState("");
 
